@@ -96,3 +96,5 @@ More details here: https://developer.wordpress.org/themes/basics/main-stylesheet
 
 List of features you can add through `add_theme_support()` function:
 https://developer.wordpress.org/reference/functions/add_theme_support/
+
+Our theme is now ready to add visual elements to it.
