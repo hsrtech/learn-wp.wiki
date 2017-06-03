@@ -78,11 +78,6 @@ More details here: https://developer.wordpress.org/themes/basics/main-stylesheet
 
         //This feature enables Theme_Logo support for a theme.
         add_theme_support( 'custom-logo' );
-
-        // This theme uses wp_nav_menu() in one location.
-        register_nav_menus( array(
-            'primary' => esc_html__( 'Primary', 'learnwp' ),
-        ) );
     }
     endif;
     add_action( 'after_setup_theme', 'learnwp_setup' );
@@ -98,3 +93,6 @@ More details here: https://developer.wordpress.org/themes/basics/main-stylesheet
 
     }
     add_action( 'wp_enqueue_scripts', 'learnwp_scripts' );
+
+List of features you can add through `add_theme_support()` function:
+https://developer.wordpress.org/reference/functions/add_theme_support/
