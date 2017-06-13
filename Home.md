@@ -7,3 +7,8 @@
 * Separation of Pages and Posts (template structure)
 * Sidebar 
 * Widgets
+
+
+***
+
+https://codex.wordpress.org/Getting_Started_with_WordPress
