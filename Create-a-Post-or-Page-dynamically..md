@@ -1,4 +1,5 @@
-| Create Post | Update Post | Delete Post |
+| Create | Update | Delete |
 | ------------- | ------------- | ------------- |
-| `wp_insert_post()` |  `wp_update_post()` | [wp_delete_post()](https://codex.wordpress.org/Function_Reference/wp_set_post_tags) |
-| `add_post_meta()` | `update_post_meta()` |  |
+| [wp_insert_post()](https://codex.wordpress.org/Plugin_API/Action_Reference/wp_insert_post) | [wp_update_post()](https://codex.wordpress.org/Function_Reference/wp_update_post) | [wp_delete_post()](https://codex.wordpress.org/Function_Reference/wp_set_post_tags) |
+| [add_post_meta()](https://codex.wordpress.org/Function_Reference/add_post_meta) | [update_post_meta()](https://codex.wordpress.org/Function_Reference/update_post_meta) | [delete_post_meta()](https://codex.wordpress.org/Function_Reference/delete_post_meta) |
+| [wp_insert_term()](https://codex.wordpress.org/Function_Reference/wp_insert_term) | [wp_update_term()](https://codex.wordpress.org/Function_Reference/wp_update_term) | [wp_delete_term()](https://codex.wordpress.org/Function_Reference/wp_delete_term)
