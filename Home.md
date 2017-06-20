@@ -8,7 +8,8 @@
 * Sidebar 
 * Widgets
 
-
+***
+* [Create/Update/Delete a Post or Page Dynamically](https://github.com/hsrtech/learn-wp/wiki/Create-a-Post-or-Page-dynamically.)
 ***
 
 https://codex.wordpress.org/Getting_Started_with_WordPress
