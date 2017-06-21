@@ -1,0 +1,1 @@
+https://codex.wordpress.org/Widgetizing_Themes
