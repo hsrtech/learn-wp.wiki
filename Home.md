@@ -4,9 +4,8 @@
 * [Hardcoded URLs or Paths](https://github.com/hsrtech/learn-wp/wiki/Hardcoded-URLs-or-Paths)
 * [The Loop](https://github.com/hsrtech/learn-wp/wiki/The-Loop-(content))
 * Post Comments
-* Separation of Pages and Posts (template structure)
-* Sidebar 
-* Widgets
+* Separation of Pages and Posts (template structure) 
+* [Widgets](https://github.com/hsrtech/learn-wp/wiki/Widgets)
 
 ***
 * [Create/Update/Delete a Post or Page Dynamically](https://github.com/hsrtech/learn-wp/wiki/Create-a-Post-or-Page-dynamically.)
