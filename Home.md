@@ -8,6 +8,7 @@
 * [Widgets](https://github.com/hsrtech/learn-wp/wiki/Widgets)
 
 ***
+* [Categories](https://github.com/hsrtech/learn-wp/wiki/Categories)
 * [Using jQuery and jQuery UI](https://github.com/hsrtech/learn-wp/wiki/Using-jQuery-and-jQuery-UI)
 * [Create/Update/Delete a Post or Page Dynamically](https://github.com/hsrtech/learn-wp/wiki/Create-a-Post-or-Page-dynamically.)
 ***
