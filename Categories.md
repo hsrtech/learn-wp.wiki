@@ -1,0 +1,1 @@
+WordPress category object structure: https://gist.github.com/niran/150888
