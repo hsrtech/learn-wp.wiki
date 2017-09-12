@@ -3,7 +3,7 @@
 * [Add Logo & Navigation](https://github.com/hsrtech/learn-wp/wiki/Add-Logo-and-Navigation)
 * [Hardcoded URLs or Paths](https://github.com/hsrtech/learn-wp/wiki/Hardcoded-URLs-or-Paths)
 * [The Loop](https://github.com/hsrtech/learn-wp/wiki/The-Loop-(content))
-* Post Comments
+* [Post Comments](https://github.com/hsrtech/learn-wp/wiki/Post-Comments)
 * Separation of Pages and Posts (template structure) 
 * [Widgets](https://github.com/hsrtech/learn-wp/wiki/Widgets)
 
