@@ -3,12 +3,22 @@
     //Localize the AJAX URL and Nonce
     add_action('wp_enqueue_scripts', 'example_localize_ajax');
     function example_localize_ajax(){
-        wp_localize_script('jquery', 'ajax', array(
+
+        wp_enqueue_script( 'myscript', get_template_directory_uri() . '/js/script.js', array('jquery'), '1.0', true );
+
+        wp_localize_script('myscript', 'ajax', array(
             'url' => admin_url('admin-ajax.php'),
             'nonce' => wp_create_nonce('example_ajax_nonce'),
         ));
     }
-    
+
+`wp_localize_script( $handle, $name, $data );` take 3 parameters
+- `$handle` is the registered script handle you are attaching the data for 
+- `$name` is the name of the variable which will contain the data.
+- `$data` is the data itself. 
+
+ **functions.php**
+   
     //Example AJAX Function
     add_action('wp_ajax_example_function', 'example_function');
     add_action('wp_ajax_nopriv_example_function', 'example_function');
