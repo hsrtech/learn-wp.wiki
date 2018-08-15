@@ -5,6 +5,7 @@
 * [The Loop](https://github.com/hsrtech/learn-wp/wiki/The-Loop-(content))
 * [Post Comments](https://github.com/hsrtech/learn-wp/wiki/Post-Comments)
 * Separation of Pages and Posts (template structure) 
+* [Sidebar](https://github.com/hsrtech/learn-wp/wiki/Sidebars)
 * [Widgets](https://github.com/hsrtech/learn-wp/wiki/Widgets)
 
 ***
