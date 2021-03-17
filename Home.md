@@ -15,4 +15,6 @@
 * [AJAX](https://github.com/hsrtech/learn-wp/wiki/AJAX)
 ***
 
+[Theme Checks](https://github.com/hsrtech/learn-wp/wiki/Important-Plugins-and-Theme-Checks)
+
 https://codex.wordpress.org/Getting_Started_with_WordPress
