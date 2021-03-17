@@ -1,3 +1,5 @@
+[Theme Tags](https://make.wordpress.org/themes/handbook/review/required/theme-tags/)
+
 [Theme Sniffer](https://github.com/WPTT/theme-sniffer)
 
 [Theme Check](https://wordpress.org/plugins/theme-check/)
